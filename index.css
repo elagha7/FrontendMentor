@@ -154,10 +154,28 @@ background: hsla(234, 85%, 45%, 0.1);
   color: hsl(234, 85%, 45%);
   margin-right: -9px;
 }
-.marks  .score {
+.marks  .score1 {
   color: black;
   font-weight: 700;
    margin-left: 66px;
+    margin-right: -8px;
+}
+.marks  .score2 {
+  color: black;
+  font-weight: 700;
+   margin-left: 66px;
+    margin-right: -8px;
+}
+.marks  .score3 {
+  color: black;
+    font-weight: 700;
+    margin-left: 80px;
+    margin-right: -9px;
+}
+.marks  .score4 {
+  color: black;
+  font-weight: 700;
+   margin-left: 81px;
     margin-right: -8px;
 }
 .outofscore{
