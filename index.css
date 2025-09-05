@@ -25,9 +25,7 @@
 .contenar{
     background-color: white;
     border-radius: 7%;
-}
-.page2 div{
-    flex-direction: row;
+     flex-direction: row;
     display: flex;
 }
 .page2 .half-left{
@@ -92,6 +90,173 @@ opacity: 60%;
 .great h4{
 opacity: 60%;
 padding: 30px;
+}
+.page2 .half-right{
+    flex-direction: column;
+    display: flex;
+    background:white;
+    color: black;
+    height: 60vh;
+    width: 40vh;
+    border-top-right-radius: 28px;
+    border-bottom-right-radius: 28px;
+    justify-content: space-between;
+   
+}
+.half-right h3{
+    display: flex;
+    align-items: flex-start;
+       margin-top: 41px;
+    margin-left: 29px;
+     font-family: var(--font-family);
+    font-size: var(--font-size);
+     font-weight: var(--font-weight-bold);
+}
+.half-right .marks{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: white;
+    width: 80%;
+    margin: 10px auto;
+    margin-bottom: 68px;
+    margin-top: 20px;
+}
+.marks div{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px;
+  border-radius: 10px;
+  font-family: var(--font-family);
+  font-weight: var(--font-weight-bold);
+}
+.mark1 {
+    background: hsla(0, 100%, 67%, 0.1); 
+  color: hsl(0, 100%, 67%);
+margin-right: -9px;
+}
+
+.mark2 {
+  background: hsla(39, 100%, 56%, 0.1); 
+  color: hsl(39, 100%, 56%);
+  margin-right: -9px;
+}
+
+.mark3 {
+  background: hsla(166, 100%, 37%, 0.1);
+  color: hsl(166, 100%, 37%);
+  margin-right: -9px;
+}
+
+.mark4 {
+background: hsla(234, 85%, 45%, 0.1); 
+  color: hsl(234, 85%, 45%);
+  margin-right: -9px;
+}
+.marks  .score {
+  color: black;
+  font-weight: 700;
+   margin-left: 66px;
+    margin-right: -8px;
+}
+.outofscore{
+     color: black;
+     opacity: 50%;
+     margin-right: 0px;
+}
+.Continue{
+    background-color: hsl(224, 30%, 27%);
+    color: white;
+    width: 34vh;
+    height: 10vh;
+    border-radius: 31px;
+    margin-bottom: 47px;
+margin-top: -42px;
+    margin-left: 24px;
+}
+@media  (max-width:375px){
+.page2{
+    background-color: hsl(221, 100%, 96%);
+    min-height: 100vh;
+     display: flex;
+    justify-content: center; 
+    align-items: center;     
+}
+.contenar{
+    background-color: white;
+    border-top-left-radius: 7%;
+    border-top-right-radius: 7%;
+     flex-direction: column;
+    display: flex;
+}
+.page2 .half-left{
+    flex-direction: column;
+    display: flex;
+    background: linear-gradient(
+  hsl(252, 100%, 67%),  
+  hsl(241, 81%, 54%));
+    color: white;
+   height: 50vh;
+    width: 50vh;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    justify-content: space-between;
+   
+}
+
+    .page2 h2 {
+        display: flex;
+        justify-content: center;
+       margin-top: 25px;
+        margin-bottom: -41px;
+        color: hsl(221, 100%, 96%);
+        font-family: var(--font-family);
+        font-weight: var(--font-weight-normal);
+        font-size: var(--font-size);
+        opacity: 60%;
+    }
+.page2 .Result {
+        background-color: hsla(256, 72%, 46%, 1);
+        height: 20vh;
+        width: 20vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 10px auto;
+        margin-bottom: -55px;
+        border-radius: 50%;
+        font-family: var(--font-family);
+        font-weight: var(--font-weight-normal);
+        font-size: 14px;
+        flex-direction: column;
+    }
+.page2 .Result h3{
+font-size: 59px;
+}
+.page2 .Result h4{
+opacity: 60%;
+}
+.page2 .great{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-normal);
+    font-size: 14px;
+    flex-direction: column;
+}
+    .great h3 {
+       font-size: 21px;
+        margin-bottom: -13px;
+    }
+}
+.great h4{
+    opacity: 60%;
+    padding: 21px;
+    margin-left: 29px;
+    margin-right: 24px;
 }
 .page2 .half-right{
     flex-direction: column;
